@@ -12,5 +12,5 @@
         </endorsedDirs>
     </libraryInfo>
     <libraryInfo home="/home/adrian/Eclipse/plugins/org.eclipse.justj.openjdk.hotspot.jre.full.linux.x86_64_25.0.4.v20260826-0822/jre" version="25.0.4.1"/>
-    <libraryInfo home="/usr/lib/jvm/java-21-openjdk-amd64" version="21.0.12.1"/>
+    <libraryInfo home="/usr/lib/jvm/java-21-openjdk-amd64" version="21.0.13.1"/>
 </libraryInfos>

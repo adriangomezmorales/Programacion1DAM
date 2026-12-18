@@ -16,6 +16,7 @@
 		<item key="WizardProjectsImportPage.STORE_HIDE_CONFLICTING_PROJECTS_ID" value="false"/>
 		<item key="WizardProjectsImportPage.STORE_SKIP_DOT_FOLDERS" value="false"/>
 		<list key="WizardProjectsImportPage.STORE_DIRECTORIES">
+			<item value="/home/adrian/Descargas/GomezMoralesAdrianexamenUD2/ExamenUD2_RA3"/>
 			<item value="/home/adrian/Escritorio/121"/>
 		</list>
 		<list key="WizardProjectsImportPage.STORE_ARCHIVES">
